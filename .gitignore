@@ -3,3 +3,7 @@
 /.gradle/
 google-services.json
 local.properties
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
