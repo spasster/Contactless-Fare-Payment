@@ -1,3 +1,5 @@
 /build
 # Project exclude paths
 /.gradle/
+google-services.json
+local.properties
